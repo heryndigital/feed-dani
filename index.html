@@ -1,8 +1,14 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Feed da Dani</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Feed da Dani · Estilo com Alma</title>
+<meta name="robots" content="noindex">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&family=Great+Vibes&display=swap">
 <style>
+html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 /* Layout: capa editorial no topo (mini calendário à esquerda, título da proposta ao centro); seções como "slides" da proposta: sobrancelha dourada, título Playfair com itálico, fio dourado, listas numeradas e telas café com pérola. */
 :root{
   --bg:#F7F1E6; --bg2:#EFE4D0; --paper:#FFFBF4; --paper2:#FBF6EC; --ink:#3A2614; --ink2:#5C4632; --muted:#7A6248;
@@ -374,11 +380,11 @@ input[type=text].dname:focus{box-shadow:none;border-bottom-color:var(--gold2)}
 .drive{display:flex;gap:8px}
 .drive a{white-space:nowrap;text-decoration:none}
 .prevcol{position:sticky;top:0;align-self:start}
-.prevcol .lbl{text-align:center}
 /* Editor no celular: abas Detalhes / Prévia */
 .mtabs{display:none}
 @media (max-width:900px){
   .dhead{padding:14px 16px 12px}
+  .dhead .ttl{font-size:20px;line-height:1.25}
   .dbody{padding:16px 16px 40px;gap:20px}
   .dbody .prevcol{order:0;position:static}
   .mtabs{display:flex;gap:4px;margin:0 16px;padding:3px;border:1px solid var(--hair);border-radius:999px;background:var(--paper);position:relative;top:10px;z-index:2;align-self:center}
@@ -388,12 +394,12 @@ input[type=text].dname:focus{box-shadow:none;border-bottom-color:var(--gold2)}
   .dbody[data-mt="prev"] .fields{display:none}
   .dbody .phone.mini2{height:calc(100dvh - 230px);max-height:700px;min-height:420px;max-width:360px}
 }
-/* Modo visualização: campos legíveis, sem aparência de desativado */
+/* Modo visualização: campos legíveis */
 .ro .drawer input[readonly],.ro .drawer textarea[readonly],.ro .drawer select:disabled,.ro .drawer .tseg button:disabled{opacity:1;color:var(--ink);-webkit-text-fill-color:var(--ink);cursor:default}
 .ro .drawer select:disabled{appearance:none;-webkit-appearance:none;background-image:none}
 .ro .drawer .tseg button:disabled:not([aria-pressed="true"]){opacity:.55}
 .ro .drawer .tseg button[aria-pressed="true"]{color:var(--cafe-ink);-webkit-text-fill-color:var(--cafe-ink)}
-@media (max-width:900px){.dhead .ttl{font-size:20px;line-height:1.25}}
+.prevcol .lbl{text-align:center}
 .toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);transform:translateX(-50%);z-index:60;background:var(--cafe2);color:var(--cafe-ink);padding:11px 18px;border-radius:999px;font-size:14px;box-shadow:var(--lift);animation:tin .3s cubic-bezier(.34,1.45,.64,1);letter-spacing:.02em}
 @keyframes tin{from{opacity:0;transform:translate(-50%,10px)}}
 
@@ -410,7 +416,18 @@ input[type=text].dname:focus{box-shadow:none;border-bottom-color:var(--gold2)}
 @keyframes vt-root-out{to{opacity:0;transform:scale(.985);filter:blur(5px)}}
 @keyframes vt-root-in{from{opacity:0;transform:scale(1.01);filter:blur(4px)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
+.loginbtn{border:1px solid var(--hair);background:transparent;color:var(--ink);border-radius:999px;padding:5px 14px;font-size:12.5px;letter-spacing:.04em}
+.loginbtn:hover{border-color:var(--gold2);background:var(--paper)}
+dialog.login{border:1px solid var(--line);border-radius:22px;padding:30px 28px;background:var(--paper);color:var(--ink);width:min(400px,calc(100% - 32px));box-shadow:var(--lift)}
+dialog.login::backdrop{background:var(--scrim);backdrop-filter:blur(2px)}
+dialog.login h2{font-size:30px;margin:8px 0 4px}
+dialog.login form{display:flex;flex-direction:column;gap:14px;margin-top:18px}
+dialog.login .err{color:var(--danger);font-size:13.5px;min-height:1em;margin:0}
+dialog.login .row{display:flex;gap:10px;justify-content:flex-end}
+.drivevid{display:flex;align-items:center;justify-content:center;gap:8px;margin:8px 12px 0;padding:9px;border-radius:8px;background:#EFEFEF;color:#0F0F0F;text-decoration:none;font-size:13px;font-weight:600}
 </style>
+</head>
+<body>
 
 <header class="cover">
   <svg class="orn" style="right:-60px;top:-30px;width:640px;height:220px" viewBox="0 0 640 220" aria-hidden="true"><path d="M0 180 C 200 80, 380 230, 640 40" fill="none" stroke="#C9A063" stroke-width="1.2"/><path d="M120 -10 C 300 120, 470 150, 640 120" fill="none" stroke="#C9A063" stroke-width=".8" opacity=".6"/></svg>
@@ -431,6 +448,7 @@ input[type=text].dname:focus{box-shadow:none;border-bottom-color:var(--gold2)}
     <div class="meta">
       <span class="pill" id="live"><span class="dot"></span>Conectando…</span>
       <span class="pill" id="role" hidden></span>
+      <button class="loginbtn" id="authbtn" type="button" hidden>Entrar</button>
     </div>
   </div>
 </header>
@@ -444,7 +462,21 @@ input[type=text].dname:focus{box-shadow:none;border-bottom-color:var(--gold2)}
 <main class="wrap" id="view" tabindex="-1"><div class="skel" aria-label="Carregando o planejamento"></div></main>
 <div class="scrim" id="scrim" hidden></div>
 <aside class="drawer" id="drawer" aria-label="Editor do post" aria-hidden="true" inert></aside>
-<input type="file" id="picker" accept="image/*,video/mp4,video/webm,video/quicktime" multiple hidden>
+<input type="file" id="picker" accept="image/*" multiple hidden>
+<dialog class="login" id="login" aria-labelledby="login-t">
+  <span class="eyebrow">Área de edição</span>
+  <h2 id="login-t">Entrar para <i>editar</i></h2>
+  <p class="tip">Sem login, o app fica só para visualização.</p>
+  <form id="loginf">
+    <div><label class="lbl" for="lg-email">E-mail</label><input type="text" id="lg-email" autocomplete="username" inputmode="email" required></div>
+    <div><label class="lbl" for="lg-pass">Senha</label><input type="password" id="lg-pass" autocomplete="current-password" required style="width:100%;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-height:42px"></div>
+    <p class="err" id="lg-err" role="alert"></p>
+    <div class="row"><button type="button" class="btn ghost" id="lg-cancel">Cancelar</button><button type="submit" class="btn primary" id="lg-go">Entrar</button></div>
+  </form>
+</dialog>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 
 <script>
 (()=>{
@@ -476,7 +508,8 @@ const VERIF='<svg width="15" height="15" viewBox="0 0 24 24" role="img" aria-lab
 const PERFIL0={usuario:"danimerighe",nome:"Dani Merighe | Estilo com Alma",bio:"",link:"",posts:0,seguidores:"",seguindo:""};
 const STCOL=()=>{const cs=getComputedStyle(document.documentElement);return Object.fromEntries(STATUS.map(([k])=>[k,cs.getPropertyValue("--st-"+k).trim()]))};
 
-let db=null, assets=null, canWrite=null;
+const FIREBASE_CONFIG={apiKey:"AIzaSyBg0m0NrOU5eZffKmoUW-35ZjZ2yHcvPFY",authDomain:"feed-dani.firebaseapp.com",projectId:"feed-dani",storageBucket:"feed-dani.firebasestorage.app",messagingSenderId:"90359275359",appId:"1:90359275359:web:6b0a9783d011e33b38a0ea"};
+let db=null, assets=null, canWrite=false, user=null;
 const S={posts:new Map(),dest:new Map(),perfil:null,loaded:{posts:false,dest:false,perfil:false},live:false,failed:false};
 const ui={route:"posts",prev:"posts",month:null,calMode:innerWidth<700?"lista":"mes",filter:"todos",q:"",sel:null,feedMode:"todos",labels:true,fp:{id:null,slide:0,full:false},es:{slide:0,full:false},armed:null};
 const pending={}, timers={}, chains={}, creating=new Set();
@@ -513,10 +546,16 @@ function commOn(ds){return comms(+ds.slice(0,4)).filter(c=>c.date===ds)}
 function upcoming(days){const t=todayISO(),e=iso(addDays(new Date(),days)),y=new Date().getFullYear();return comms(y).concat(comms(y+1)).filter(c=>c.date>=t&&c.date<=e).sort((a,b)=>a.date<b.date?-1:1)}
 
 /* ---------- mídia ---------- */
-const src=m=>!m?"":m.file?m.file:m.asset?"/_blob/"+m.asset:"";
-function cover(p){if(p.capa&&src(p.capa))return{src:src(p.capa),kind:"image"};const ms=p.midias||[];const im=ms.find(m=>m.kind!=="video");if(im)return{src:src(im),kind:"image"};if(ms[0])return{src:src(ms[0]),kind:"video"};return null}
+const BLANK="data:image/gif;base64,R0lGODlhAQABAAAAACw=",imgCache={},imgWait={};
+function imgSrc(id){if(imgCache[id])return imgCache[id];if(!imgWait[id]&&db){imgWait[id]=db.collection("arquivos").doc(id).get().then(d=>{if(d.exists){imgCache[id]=d.data().data;render();if(ui.sel){mbox();refreshPrev()}const ph=$("#fphone");if(ph&&ui.route==="feed")ph.innerHTML=phoneInner("f")}}).catch(()=>{delete imgWait[id]})}return BLANK}
+const src=m=>!m?"":m.file?m.file:m.img?imgSrc(m.img):"";
+const driveId=u=>{const m=String(u||"").match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?(?:[^#]*&)?id=|thumbnail\?(?:[^#]*&)?id=)([\w-]{20,})/);return m?m[1]:""};
+const linkThumb=u=>{u=String(u||"").trim();const id=driveId(u);if(id)return`https://drive.google.com/thumbnail?id=${id}&sz=w1080`;return /^https?:\/\/\S+\.(jpe?g|png|webp|gif)(\?\S*)?$/i.test(u)?u:""};
+function cover(p){if(p.capa&&src(p.capa))return{src:src(p.capa),kind:"image"};const ms=p.midias||[];const im=ms.find(m=>m.kind!=="video");if(im)return{src:src(im),kind:"image"};if(ms[0])return{src:src(ms[0]),kind:"video"};const lt=linkThumb(p.drive);if(lt)return{src:lt,kind:"image"};return null}
+function dthumbHTML(u){const lt=linkThumb(u);if(!lt)return u&&/^https?:/.test(u)?"Para gerar a capa sozinha, cole o link do <b>arquivo</b> (não da pasta) e deixe o compartilhamento como “Qualquer pessoa com o link”.":"";
+  return `<div style="display:flex;gap:12px;align-items:center"><img src="${esc(lt)}" alt="" referrerpolicy="no-referrer" style="width:72px;height:96px;object-fit:cover;border-radius:8px;border:1px solid var(--line)" onerror="this.parentNode.innerHTML='Não consegui ler a capa: confira se o arquivo está como “Qualquer pessoa com o link”.'"><span>Capa automática tirada do link. Se você enviar uma imagem acima, ela passa a ser a capa.</span></div>`}
 function coverHTML(p){const c=cover(p);if(!c)return `<div class="placeholder" aria-hidden="true">${esc((p.titulo||"?").trim().charAt(0).toUpperCase())}</div>`;
-  return c.kind==="video"?`<video src="${esc(c.src)}#t=0.5" muted playsinline preload="metadata"></video>`:`<img src="${esc(c.src)}" alt="" loading="lazy">`}
+  return c.kind==="video"?`<video src="${esc(c.src)}#t=0.5" muted playsinline preload="metadata"></video>`:`<img src="${esc(c.src)}" alt="" loading="lazy" referrerpolicy="no-referrer">`}
 function hlCover(d){return d.capa&&src(d.capa)?`<img src="${esc(src(d.capa))}" alt="">`:`<span>${esc((d.nome||"?").trim().charAt(0).toUpperCase())}</span>`}
 
 /* ---------- dados ---------- */
@@ -524,7 +563,7 @@ const posts=()=>[...S.posts.values()];
 const dests=()=>[...S.dest.values()].sort((a,b)=>(a.ordem??99)-(b.ordem??99));
 const perfil=()=>Object.assign({},PERFIL0,S.perfil||{});
 function sortByDate(a,b){const ka=(a.data||"9999")+(a.hora||""),kb=(b.data||"9999")+(b.hora||"");return ka<kb?-1:ka>kb?1:(a.createdAt||"")<(b.createdAt||"")?-1:1}
-const writable=()=>!!db&&canWrite!==false;
+const writable=()=>!!db&&!!user;
 
 function apply(path,patch){const[col,id]=path.split("/");const m=col==="posts"?S.posts:col==="destaques"?S.dest:null;
   if(m){const o=m.get(id);if(o)Object.assign(o,patch)}else if(path==="perfil/main"){S.perfil=Object.assign({},S.perfil||{},patch)}}
@@ -535,9 +574,8 @@ function flush(path){const p=pending[path];if(!p)return;delete pending[path];
     .then(()=>{if(!Object.keys(pending).length)setSave("Salvo")},writeErr)}
 function flushAll(){Object.keys(pending).forEach(k=>{clearTimeout(timers[k]);flush(k)})}
 function writeErr(e){const c=e&&e.code;setSave("");
-  if(c==="invalid_argument"&&canWrite!==true){canWrite=false;applyRole();toast("Você está no modo de visualização: as alterações não são salvas.");render();return}
-  if(c==="quota_exceeded"){toast("O espaço de armazenamento do app está cheio. Apague posts ou arquivos que não usa mais.");return}
-  if(c==="revoked"){toast("Seu acesso a este app mudou. Recarregue a página.");return}
+  if(c==="permission-denied"){toast(user?"Sua conta não tem permissão para editar este app.":"Entre com seu login para editar.");return}
+  if(c==="resource-exhausted"){toast("O limite gratuito do dia foi atingido. Tente de novo amanhã.");return}
   toast("Não foi possível salvar agora. Tente de novo em instantes.")}
 function setSave(t){const el=$("#saving");if(el)el.textContent=t}
 
@@ -546,7 +584,7 @@ function createPost(fields){if(!writable())return;const ref=db.collection("posts
   S.posts.set(ref.id,Object.assign({id:ref.id},p));creating.add(ref.id);
   chains["posts/"+ref.id]=ref.set(p).then(()=>creating.delete(ref.id),e=>{creating.delete(ref.id);S.posts.delete(ref.id);writeErr(e);closeEditor();render()});
   render();renderMini();openEditor(ref.id,true)}
-function deletePost(id){const path="posts/"+id;clearTimeout(timers[path]);delete pending[path];S.posts.delete(id);closeEditor();render();renderMini();
+function deletePost(id){const path="posts/"+id;const old=S.posts.get(id);if(old)dropFiles((old.midias||[]).concat(old.capa?[old.capa]:[]));clearTimeout(timers[path]);delete pending[path];S.posts.delete(id);closeEditor();render();renderMini();
   (chains[path]||Promise.resolve()).catch(()=>{}).then(()=>db.doc(path).delete()).then(()=>toast("Post excluído"),writeErr)}
 function createDest(){if(!writable())return;const ref=db.collection("destaques").doc();const max=dests().reduce((m,d)=>Math.max(m,d.ordem||0),0);
   const d={nome:"Novo destaque",ordem:max+1,etapa:"conhecer",status:"criar",objetivo:"",cta:"",stories:[],capa:null};
@@ -561,15 +599,19 @@ async function shrink(file){if(!/^image\/(jpeg|png|webp)$/.test(file.type))retur
   try{const bmp=await createImageBitmap(file);const max=1600,sc=Math.min(1,max/Math.max(bmp.width,bmp.height));if(sc===1&&file.size<3e6)return file;
     const c=document.createElement("canvas");c.width=Math.round(bmp.width*sc);c.height=Math.round(bmp.height*sc);c.getContext("2d").drawImage(bmp,0,0,c.width,c.height);
     const b=await new Promise(r=>c.toBlob(r,"image/jpeg",.86));return b||file}catch(_){return file}}
-async function uploadFiles(files,onDone){if(!assets){toast("Envio de arquivos disponível só para quem edita o app.");return}
-  const list=[...files].filter(f=>/^(image|video)\//.test(f.type));if(!list.length){toast("Escolha imagens ou vídeos.");return}
-  const out=[];
+async function toDataURL(file){const bmp=await createImageBitmap(file);let max=1440,q=.85,out="";
+  for(let k=0;k<6;k++){const sc=Math.min(1,max/Math.max(bmp.width,bmp.height)),c=document.createElement("canvas");c.width=Math.round(bmp.width*sc);c.height=Math.round(bmp.height*sc);
+    c.getContext("2d").drawImage(bmp,0,0,c.width,c.height);out=c.toDataURL("image/jpeg",q);if(out.length<900000)return out;max=Math.round(max*.82);q=Math.max(.6,q-.06)}return out.length<1000000?out:null}
+async function uploadFiles(files,onDone){if(!writable()){toast("Entre com seu login para enviar arquivos.");return}
+  const all=[...files],vids=all.filter(f=>f.type.startsWith("video/")),list=all.filter(f=>f.type.startsWith("image/"));
+  if(vids.length)toast("Vídeos não são enviados pelo app: suba no Google Drive e cole o link no campo do Drive.");
+  if(!list.length)return;const out=[];
   for(let i=0;i<list.length;i++){const f=list[i];toast(`Enviando ${i+1} de ${list.length}…`);
-    try{const isV=f.type.startsWith("video/");if(isV&&f.size>20*1024*1024){toast(`“${f.name}” passa de 20 MB. Comprima o vídeo e envie de novo.`);continue}
-      if(f.type==="video/quicktime"){toast(`“${f.name}” está em .mov. Exporte em MP4 e envie de novo.`);continue}
-      const blob=isV?f:await shrink(f);const r=await assets.upload(blob,{type:blob.type||f.type});out.push({asset:r.id,kind:isV?"video":"image",nome:f.name})}
-    catch(e){const c=e&&e.code;toast(c==="too_large"?`“${f.name}” é grande demais (limite de 20 MB).`:c==="unsupported_type"?`O formato de “${f.name}” não é aceito.`:c==="quota_or_state"?"O espaço de arquivos do app está cheio.":c==="rate_limited"?"Muitos envios seguidos. Espere um pouco e tente de novo.":`Não foi possível enviar “${f.name}”.`);if(c==="rate_limited"||c==="quota_or_state")break}}
-  if(out.length){onDone(out);toast(out.length===1?"Arquivo adicionado":out.length+" arquivos adicionados")}}
+    try{const data=await toDataURL(f);if(!data){toast(`“${f.name}” é grande demais mesmo comprimida.`);continue}
+      const ref=db.collection("arquivos").doc();await ref.set({data,nome:f.name,createdAt:new Date().toISOString()});imgCache[ref.id]=data;out.push({img:ref.id,kind:"image",nome:f.name})}
+    catch(e){toast(e&&e.code==="permission-denied"?"Sua conta não tem permissão para editar.":`Não foi possível enviar “${f.name}”.`);if(e&&e.code==="permission-denied")break}}
+  if(out.length){onDone(out);toast(out.length===1?"Imagem adicionada":out.length+" imagens adicionadas")}}
+function dropFiles(list){(list||[]).forEach(m=>{if(m&&m.img&&db)db.collection("arquivos").doc(m.img).delete().catch(()=>{})})}
 let pickCb=null;
 function pick(multi,cb){pickCb=cb;picker.multiple=multi;picker.value="";picker.click()}
 picker.onchange=()=>{if(pickCb&&picker.files.length)uploadFiles(picker.files,pickCb)};
@@ -577,7 +619,7 @@ picker.onchange=()=>{if(pickCb&&picker.files.length)uploadFiles(picker.files,pic
 /* ---------- geral ---------- */
 let toastT=null;
 function toast(t){let d=$(".toast");if(!d){d=document.createElement("div");d.className="toast";d.setAttribute("role","status");document.body.appendChild(d)}d.textContent=t;clearTimeout(toastT);toastT=setTimeout(()=>d.remove(),2600)}
-function applyRole(){document.body.classList.toggle("ro",!writable());const r=$("#role");if(!db){r.hidden=true;return}r.hidden=false;r.textContent=writable()?"Modo edição":"Modo visualização"}
+function applyRole(){document.body.classList.toggle("ro",!writable());const r=$("#role"),b=$("#authbtn");if(!db){r.hidden=true;b.hidden=true;return}r.hidden=false;r.textContent=writable()?"Modo edição":"Modo visualização";b.hidden=false;b.textContent=user?"Sair":"Entrar para editar"}
 function setLive(){const el=$("#live");if(!db){el.innerHTML='<span class="dot"></span>Sem conexão com os dados';return}
   el.innerHTML=S.live?'<span class="dot live"></span>Ao vivo':S.failed?'<span class="dot"></span>Sem resposta dos dados':'<span class="dot"></span>Conectando…'}
 const reduced=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -592,9 +634,25 @@ function render(){if(rq)return;rq=true;requestAnimationFrame(()=>{rq=false;doRen
 function doRender(){const a=document.activeElement;
   if(a&&view.contains(a)&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)&&a.type!=="checkbox"&&a.type!=="file"){deferred=true;livePartial();return}
   deferred=false;const y=scrollY;
-  if(!db){view.innerHTML=`<div class="notice"><h3>Os dados não estão disponíveis aqui</h3><p style="margin:0">Abra este app pelo link do Claude para ver e editar o planejamento.</p></div>`;return}
+  if(!db){view.innerHTML=`<div class="notice"><h3>Os dados não estão disponíveis aqui</h3><p style="margin:0">Não foi possível conectar ao banco de dados. Verifique a internet e recarregue a página.</p></div>`;return}
   if(!S.loaded.posts){view.innerHTML=S.failed?`<div class="notice">Ainda não foi possível carregar o planejamento. Verifique a conexão; a página tenta de novo sozinha.</div>`:'<div class="skel" aria-label="Carregando o planejamento"></div>';return}
+  if(user&&!S.posts.size&&!S.dest.size){view.innerHTML=`<div class="notice"><span class="eyebrow">Primeiro acesso</span><h3 style="margin-top:8px">O banco está <i>vazio</i></h3><p>Importe os posts, a bio e os destaques que já estavam planejados.</p><button class="btn primary" id="seedb">Importar dados iniciais</button></div>`;$("#seedb").onclick=importSeed;return}
   ({posts:vPosts,calendario:vCal,feed:vFeed,destaques:vDest})[ui.route]();window.scrollTo({top:y})}
+async function checkUpdate(){const old=$("#updbar");if(old)old.remove();if(!user||!db)return;
+  try{const r=await fetch("atualizacao.json",{cache:"no-store"});if(!r.ok)return;const u=await r.json();
+    const m=await db.collection("meta").doc("sync").get();if(m.exists&&m.data().rev===u.rev)return;
+    const bar=document.createElement("div");bar.id="updbar";bar.className="notice";
+    bar.style.cssText="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:60;display:flex;gap:16px;align-items:center;flex-wrap:wrap;box-shadow:0 12px 40px rgba(60,40,20,.18);max-width:92vw";
+    bar.innerHTML=`<span><b>Atualização disponível:</b> ${esc(u.descricao||"")}</span><button class="btn primary" id="updb">Aplicar</button>`;document.body.appendChild(bar);
+    $("#updb").onclick=async()=>{const b=$("#updb");b.disabled=true;b.textContent="Aplicando…";
+      try{const batch=db.batch();Object.entries(u.dados).forEach(([col,docs])=>Object.entries(docs).forEach(([id,v])=>batch.set(db.collection(col).doc(id),v,{merge:true})));
+        batch.set(db.collection("meta").doc("sync"),{rev:u.rev,at:new Date().toISOString()});await batch.commit();bar.remove();toast("Atualização aplicada")}
+      catch(e){b.disabled=false;b.textContent="Aplicar";toast(e&&e.code==="permission-denied"?"Sua conta não tem permissão. Confira o e-mail nas regras do Firestore.":"Não foi possível aplicar. Tente de novo.")}}
+  }catch(e){}}
+async function importSeed(){const b=$("#seedb");b.disabled=true;b.textContent="Importando…";
+  try{const r=await fetch("seed.json");const d=await r.json();const batch=db.batch();
+    Object.entries(d).forEach(([col,docs])=>Object.entries(docs).forEach(([id,v])=>batch.set(db.collection(col).doc(id),v)));await batch.commit();toast("Dados importados")}
+  catch(e){b.disabled=false;b.textContent="Importar dados iniciais";toast(e&&e.code==="permission-denied"?"Sua conta não tem permissão. Confira o e-mail nas regras do Firestore.":"Não foi possível importar. Tente de novo.")}}
 view.addEventListener("focusout",()=>setTimeout(()=>{if(deferred&&!view.contains(document.activeElement))render()},0));
 function livePartial(){if(ui.route==="feed"){const ph=$("#fphone");if(ph)ph.innerHTML=phoneInner("f")}if(ui.route==="destaques"){const s=$("#hlrow");if(s)s.innerHTML=hlRowHTML()}}
 function head(eb,title,desc,script,acts){return `<div class="sh"><div><span class="eyebrow">${eb}</span><h2>${title}</h2>${desc?`<p>${desc}</p>`:""}${script?`<div class="script" style="font-size:26px;margin-top:6px">${script}</div>`:""}</div>${acts?`<div class="acts">${acts}</div>`:""}<hr class="rule gold"></div>`}
@@ -711,10 +769,13 @@ function phoneFeedHTML(){const P=perfil(),l=feedList(),act=dests().filter(d=>d.s
 function phonePostHTML(p,st){const P=perfil(),ms=p.midias||[],n=ms.length;if(st.slide>=n)st.slide=0;const m=ms[st.slide];
   const isReel=p.tipo==="reel"||(n===1&&m&&m.kind==="video");
   let h=`<div class="ph"><img src="${esc(P.avatar?src(P.avatar):"media/avatar.jpg")}" alt=""><div><b>${esc(P.usuario)}</b>${p.data?`<small>${fmtLong(p.data)}${p.hora?" · "+esc(p.hora):""}</small>`:""}</div></div>`;
-  if(!n)h+=`<div class="media"><div class="nofile">Nenhum arquivo ainda.<br>Adicione imagens ou vídeo ao post.</div></div>`;
+  const lt=!n?linkThumb(p.drive):"";
+  if(!n&&lt)h+=`<div class="media ${isReel?"reel":""}"><img src="${esc(lt)}" alt="Capa gerada pelo link" referrerpolicy="no-referrer"></div>`;
+  else if(!n)h+=`<div class="media"><div class="nofile">Nenhum arquivo ainda.<br>Adicione imagens ou vídeo ao post.</div></div>`;
   else{h+=`<div class="media ${isReel?"reel":""}" data-swipe>`+(m.kind==="video"?`<video src="${esc(src(m))}" ${p.capa?`poster="${esc(src(p.capa))}"`:""} muted loop autoplay playsinline controls></video>`:`<img src="${esc(src(m))}" alt="Arquivo ${st.slide+1} de ${n}">`)
     +(n>1?`<span class="cnt">${st.slide+1}/${n}</span>`:"")+(st.slide>0?`<button class="nav p" data-a="prev" aria-label="Anterior">‹</button>`:"")+(st.slide<n-1?`<button class="nav n" data-a="next" aria-label="Próximo">›</button>`:"")+`</div>`;
     if(n>1)h+=`<div class="dots">${ms.map((_,i)=>`<i class="${i===st.slide?"on":""}"></i>`).join("")}</div>`}
+  if(p.drive&&/^https?:\/\//.test(p.drive)&&(p.tipo==="reel"||(m&&m.kind==="video")))h+=`<a class="drivevid" href="${esc(p.drive)}" target="_blank" rel="noopener">▶ Ver vídeo no Google Drive</a>`;
   h+=`<div class="pacts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3-6.2L20 5l-.8 3A8 8 0 0 1 20 12z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><svg viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>`;
   const cp=p.legenda||"",flat=cp.replace(/\n+/g," ");
   h+=!cp?`<div class="cap" style="color:var(--phone-muted)">Sem legenda ainda.</div>`:(!st.full&&flat.length>FOLD?`<div class="cap"><b>${esc(P.usuario)}</b> ${esc(flat.slice(0,FOLD).trim())}… <button data-a="more">mais</button></div>`:`<div class="cap"><b>${esc(P.usuario)}</b> ${esc(cp)}</div>`);
@@ -788,7 +849,7 @@ function vDest(){const all=dests(),act=all.filter(d=>d.status!=="arquivar"),arch
     const nw=$("[data-new]",c);if(nw)nw.onkeydown=e=>{if(e.key==="Enter"&&nw.value.trim()){e.preventDefault();const s=(d().stories||[]).concat([{t:nw.value.trim(),ok:false}]);queue(path,{stories:s},0);nw.value="";nw.blur();doRender();setTimeout(()=>{const n2=$(`[data-did="${id}"] [data-new]`);if(n2)n2.focus()},40)}};
     $$("[data-mvd]",c).forEach(b=>b.onclick=()=>{const list=dests().filter(x=>(x.status==="arquivar")===(d().status==="arquivar"));const i=list.findIndex(x=>x.id===id),j=i+(+b.dataset.mvd);if(j<0||j>=list.length)return;
       const a=list[i],o=list[j],oa=a.ordem,ob=o.ordem;queue("destaques/"+a.id,{ordem:ob===oa?ob+(+b.dataset.mvd):ob},0);queue("destaques/"+o.id,{ordem:oa},0);vt(doRender)});
-    const cv=$("[data-cv]",c);if(cv)cv.onclick=()=>pick(false,out=>{const im=out.find(x=>x.kind==="image");if(im){queue(path,{capa:{asset:im.asset}},0);render()}else toast("Use uma imagem como capa.")});
+    const cv=$("[data-cv]",c);if(cv)cv.onclick=()=>pick(false,out=>{const im=out.find(x=>x.kind==="image");if(im){queue(path,{capa:{img:im.img}},0);render()}else toast("Use uma imagem como capa.")});
     const del=$("[data-del]",c);if(del)del.onclick=()=>{if(ui.armed!=="d"+id){ui.armed="d"+id;del.classList.add("armed");del.textContent="Confirmar exclusão";setTimeout(()=>{if(ui.armed==="d"+id){ui.armed=null;del.classList.remove("armed");del.textContent="Excluir"}},4000);return}ui.armed=null;deleteDest(id)}})}
 
 /* ---------- Editor de post ---------- */
@@ -813,7 +874,7 @@ function buildDrawer(){const p=S.posts.get(ui.sel);if(!p){closeEditor();return}c
         <div><label class="lbl" for="f-hora">Horário</label><input type="time" id="f-hora" data-f="hora" value="${esc(p.hora)}" ${ro}></div></div>
       <div><label class="lbl" for="f-pilar">Pilar de conteúdo</label><select id="f-pilar" data-f="pilar" ${dis}><option value="">Sem pilar</option>${PILARES.map(x=>`<option ${p.pilar===x?"selected":""}>${esc(x)}</option>`).join("")}</select></div></div></section>
     <section class="blk"><span class="bn">02</span><div class="bc"><h4>Arquivos</h4><div id="mbox"></div>
-      <div><label class="lbl" for="f-drive">Original no Google Drive</label><div class="drive"><input type="url" id="f-drive" data-f="drive" value="${esc(p.drive)}" placeholder="Cole o link da pasta ou do arquivo" ${ro}><a class="btn small" id="drivego" href="${esc(/^https?:\/\//.test(p.drive||"")?p.drive:"#")}" target="_blank" rel="noopener" ${/^https?:\/\//.test(p.drive||"")?"":"hidden"}>Abrir</a></div></div></div></section>
+      <div><label class="lbl" for="f-drive">Original no Google Drive</label><div class="drive"><input type="url" id="f-drive" data-f="drive" value="${esc(p.drive)}" placeholder="Cole o link da pasta ou do arquivo" ${ro}><a class="btn small" id="drivego" href="${esc(/^https?:\/\//.test(p.drive||"")?p.drive:"#")}" target="_blank" rel="noopener" ${/^https?:\/\//.test(p.drive||"")?"":"hidden"}>Abrir</a></div><div id="drivethumb" class="tip" style="margin-top:10px">${dthumbHTML(p.drive)}</div></div></div></section>
     <section class="blk"><span class="bn">03</span><div class="bc"><h4>Legenda</h4><textarea id="f-leg" data-f="legenda" rows="11" aria-label="Legenda" ${ro}>${esc(p.legenda)}</textarea>
       <div class="capfoot"><span class="count" id="lcnt"></span><button class="btn small" id="copyl">Copiar legenda</button></div>
       <div><span class="lbl">Aparece antes do “mais”</span><div class="fold" id="fold"></div></div></div></section>
@@ -824,7 +885,7 @@ function buildDrawer(){const p=S.posts.get(ui.sel);if(!p){closeEditor();return}c
   const path="posts/"+p.id,instant=i=>i.tagName==="SELECT"||i.type==="date"||i.type==="time";
   $$("[data-f]",drawer).forEach(i=>{const k=i.dataset.f;i.addEventListener(instant(i)?"change":"input",()=>{
     queue(path,{[k]:i.value},instant(i)?0:600);
-    if(k==="legenda"){meta();refreshPrev()}if(k==="drive"){const ok=/^https?:\/\//.test(i.value);const a=$("#drivego");a.hidden=!ok;a.href=ok?i.value:"#"}
+    if(k==="legenda"){meta();refreshPrev()}if(k==="drive"){const ok=/^https?:\/\//.test(i.value);const a=$("#drivego");a.hidden=!ok;a.href=ok?i.value:"#";const dt=$("#drivethumb");if(dt)dt.innerHTML=dthumbHTML(i.value);S.posts.get(p.id)&&(S.posts.get(p.id).drive=i.value);refreshPrev();render()}
     if(k==="data"||k==="hora")refreshPrev();if(k==="pilar"){const e=$(".dhead .eyebrow",drawer);if(e)e.textContent=(TIPN[S.posts.get(p.id).tipo]||"Post")+(i.value?" · "+i.value:"")}
     if(["titulo","status","data","hora","pilar"].includes(k)){render();renderMini()}})});
   $$("[data-tipo]",drawer).forEach(b=>b.onclick=()=>{queue(path,{tipo:b.dataset.tipo},0);$$("[data-tipo]",drawer).forEach(x=>x.setAttribute("aria-pressed",x===b));mbox();refreshPrev();render()});
@@ -842,14 +903,14 @@ function mbox(){const box=$("#mbox");if(!box)return;const p=S.posts.get(ui.sel),
     ${w?`<div class="ctl"><button data-ml="${i}" ${i===0?"disabled":""} aria-label="Mover para trás">‹</button><button data-mx="${i}" aria-label="Remover arquivo">✕</button><button data-mr="${i}" ${i===ms.length-1?"disabled":""} aria-label="Mover para frente">›</button></div>`:""}</div>`).join("")}</div>`:""}
     ${p.tipo==="reel"?`<div style="display:flex;gap:14px;align-items:center;margin-top:12px"><div class="mi" style="width:72px;flex-shrink:0">${p.capa?`<img src="${esc(src(p.capa))}" alt="Capa do Reels">`:'<div class="placeholder" style="font-size:12px;font-family:var(--ui)">sem capa</div>'}</div>
       <div><div style="font-family:var(--display);font-size:17px">Capa do Reels</div><p class="tip">A imagem que aparece na grade do perfil.</p>${w&&assets?`<button class="btn small" id="capab" style="margin-top:6px">${p.capa?"Trocar capa":"Enviar capa"}</button>`:""}${w&&p.capa?` <button class="btn small ghost" id="capax">Remover</button>`:""}</div></div>`:""}
-    ${w?(assets?`<div class="drop" id="drop" style="margin-top:12px"><b>Arraste imagens ou vídeos para cá</b><button class="btn small" id="addm">Escolher arquivos</button><span class="tip">Dica: escolha direto da pasta do Google Drive no seu computador. Vídeos em MP4 de até 20 MB.</span></div>`:`<p class="tip" style="margin-top:8px">O envio de arquivos não está disponível nesta visualização.</p>`):(ms.length?"":'<p class="tip">Nenhum arquivo neste post.</p>')}`;
+    ${w?(assets?`<div class="drop" id="drop" style="margin-top:12px"><b>Arraste as imagens para cá</b><button class="btn small" id="addm">Escolher imagens</button><span class="tip">Dica: escolha direto da pasta do Google Drive no seu computador. Vídeos ficam no Drive: cole o link no campo abaixo.</span></div>`:""):(ms.length?"":'<p class="tip">Nenhum arquivo neste post.</p>')}`;
   $$("[data-ml]",box).forEach(b=>b.onclick=()=>{const a=ms.slice(),i=+b.dataset.ml;[a[i-1],a[i]]=[a[i],a[i-1]];set(a)});
   $$("[data-mr]",box).forEach(b=>b.onclick=()=>{const a=ms.slice(),i=+b.dataset.mr;[a[i+1],a[i]]=[a[i],a[i+1]];set(a)});
-  $$("[data-mx]",box).forEach(b=>b.onclick=()=>{const a=ms.filter((_,j)=>j!==+b.dataset.mx);ui.es.slide=0;set(a)});
+  $$("[data-mx]",box).forEach(b=>b.onclick=()=>{dropFiles([ms[+b.dataset.mx]]);const a=ms.filter((_,j)=>j!==+b.dataset.mx);ui.es.slide=0;set(a)});
   const add=$("#addm");if(add)add.onclick=()=>pick(true,out=>{const cur=(S.posts.get(p.id).midias||[]).concat(out);set(cur,p.tipo==="carrossel"&&cur.length===1&&cur[0].kind==="video"?{tipo:"reel"}:null)});
   const dz=$("#drop");if(dz){dz.addEventListener("dragover",e=>{if(![...e.dataTransfer.types].includes("Files"))return;e.preventDefault();dz.classList.add("over")});dz.addEventListener("dragleave",()=>dz.classList.remove("over"));
     dz.addEventListener("drop",e=>{e.preventDefault();dz.classList.remove("over");if(e.dataTransfer.files.length)uploadFiles(e.dataTransfer.files,out=>set((S.posts.get(p.id).midias||[]).concat(out)))})}
-  const cb=$("#capab");if(cb)cb.onclick=()=>pick(false,out=>{const im=out.find(x=>x.kind==="image");if(im){queue(path,{capa:{asset:im.asset}},0);mbox();refreshPrev();render()}else toast("Use uma imagem como capa.")});
+  const cb=$("#capab");if(cb)cb.onclick=()=>pick(false,out=>{const im=out.find(x=>x.kind==="image");if(im){if(p.capa)dropFiles([p.capa]);queue(path,{capa:{img:im.img}},0);mbox();refreshPrev();render()}else toast("Use uma imagem como capa.")});
   const cx=$("#capax");if(cx)cx.onclick=()=>{queue(path,{capa:null},0);mbox();refreshPrev();render()}}
 function syncDrawer(){const p=S.posts.get(ui.sel);if(!p){if(ui.sel){toast("Este post foi excluído.");closeEditor()}return}if(pending["posts/"+p.id])return;
   $$("[data-f]",drawer).forEach(i=>{if(i===document.activeElement)return;const v=p[i.dataset.f]==null?"":p[i.dataset.f];if(i.value!==String(v))i.value=v});
@@ -863,19 +924,25 @@ let loadT=null;
 function onData(){if(ui.sel)syncDrawer();render();renderMini();setLive()}
 function subscribe(){loadT=setTimeout(()=>{if(!S.live){S.failed=true;setLive();render()}},10000);
   const live=md=>{if(!md.fromCache&&!S.live){S.live=true;S.failed=false;clearTimeout(loadT);setLive()}};
-  const err=e=>{if(e&&e.code==="revoked")toast("Seu acesso a este app mudou. Recarregue a página.");S.failed=true;setLive();render()};
+  const err=e=>{if(e&&e.code==="permission-denied")toast("As regras do banco ainda não liberam a leitura. Publique as regras do Firestore.");S.failed=true;setLive();render()};
   db.collection("posts").onSnapshot(s=>{S.posts=merge(S.posts,s,"posts");S.loaded.posts=true;live(s.metadata);onData()},err);
   db.collection("destaques").onSnapshot(s=>{S.dest=merge(S.dest,s,"destaques");S.loaded.dest=true;onData()},err);
   db.doc("perfil/main").onSnapshot(s=>{S.perfilExists=s.exists;S.perfil=s.exists?Object.assign({},s.data(),pending["perfil/main"]||{}):(S.perfil||null);S.loaded.perfil=true;onData()},err)}
 route();applyRole();setLive();renderMini(true);
 addEventListener("beforeunload",flushAll);
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")flushAll()});
-const C=window.claude;
-if(!C||!C.use){db=null;render();setLive()}else{
-  C.use("db").then(d=>{db=d;applyRole();setLive();if(d)subscribe();render()},()=>{db=null;render();setLive()});
-  C.use("assets").then(a=>{assets=a;if(ui.sel)mbox()},()=>{});
-  C.use("user").then(u=>{if(!u||!u.can)return;u.can("data.write").then(v=>{if(v===false||v===true){canWrite=v;applyRole();render();if(ui.sel)buildDrawer()}},()=>{})},()=>{})}
+function startFirebase(){if(!window.firebase){db=null;render();setLive();return}
+  try{firebase.initializeApp(FIREBASE_CONFIG);db=firebase.firestore();}catch(e){db=null;render();setLive();return}
+  assets=true;applyRole();setLive();subscribe();render();
+  const auth=firebase.auth(),dlg=$("#login");
+  auth.onAuthStateChanged(u=>{user=u;applyRole();render();if(ui.sel)buildDrawer();checkUpdate()});
+  $("#authbtn").onclick=()=>{if(user){auth.signOut().then(()=>toast("Você saiu. Agora o app está só para visualização."));return}$("#lg-err").textContent="";dlg.showModal();setTimeout(()=>$("#lg-email").focus(),50)};
+  $("#lg-cancel").onclick=()=>dlg.close();
+  $("#loginf").onsubmit=e=>{e.preventDefault();const go=$("#lg-go");go.disabled=true;$("#lg-err").textContent="";
+    auth.signInWithEmailAndPassword($("#lg-email").value.trim(),$("#lg-pass").value).then(()=>{dlg.close();$("#lg-pass").value="";toast("Pronto, você pode editar.")})
+    .catch(er=>{const c=er&&er.code;$("#lg-err").textContent=c==="auth/too-many-requests"?"Muitas tentativas. Espere alguns minutos.":c==="auth/network-request-failed"?"Sem conexão. Verifique a internet.":"E-mail ou senha incorretos."}).finally(()=>{go.disabled=false})}}
+startFirebase();
 })();
 </script>
-
-</body></html>
+</body>
+</html>
